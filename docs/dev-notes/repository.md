@@ -4,6 +4,31 @@ Moved out of `CLAUDE.md` unchanged on 2026-12-05 (S0 of the 1.0 process), so tha
 names of the project's working documents were brought up to date. Search with grep and read only the section a job
 needs. Where the project's rules card (`claude/quillbinder-rules-card.md`) says otherwise, it wins.
 
+## Quillbinder_Linux, the Linux line's own repository (2026-12-18)
+
+- The writer's request: `Shelin-boop/Quillbinder_Linux` is the working repository for the Linux program's development and
+  releases. Its `main` begins with one commit that holds the files of `Shelin-boop/Quillbinder_Collection`'s `main` at
+  0575899 (0.108.0 rc9; the same tree passed `linux/full` on 2026-12-17), unchanged, so the folder layout, the scripts and
+  the suites are the same (the writer's choice: one fresh commit, not the history). The history before it, the
+  Collection's other branches, its tags and its releases stay in the Collection; `git log` and `git blame` of older
+  changes are read there.
+- Runs here: `linux.yml` (every push to `linux/**`, `claude/**` and `main`; the commit status `linux/full`) and
+  `system-test.yml` (its pre-release `linux-st` is this repository's). Their guards name `Shelin-boop/Quillbinder_Linux`.
+- Still guarded to the Collection, so they do nothing here: `release.yml`, `untested-release.yml`, `publish-release.yml`,
+  `test-release.yml`, `addon-release.yml`, `deps.yml`, `qt-linux.yml`, `ccache.yml`, `models-5.yml`, `models-6.yml`,
+  `models-check.yml`, `security-watch.yml` and `wan-peer.yml` (`ccache.yml` also names the folder
+  `/home/claude/quillbinder_collection`, and `tests/crashsafe/cs_livesync.cpp` the Collection's pre-release `wan-peer`). They move once the writer has decided where the releases,
+  the update file and the download page live (the releases need the secrets `QB_SIGNING_KEY` and `QB_ADDON_KEY` in this
+  repository, which only the writer can add).
+- Still read from the Collection: the ready-made packs of the build (`tools/get-qt.sh`, `tools/deps-pack.sh`,
+  `tools/get-ccache.sh`: `QB_QT_REPO` and `QB_DEPS_REPO` default to it; pinned by SHA-256, public downloads), and by the
+  program itself the update file (`src/core/UpdateCheck.cpp`, the Collection's GitHub Pages) and the AI models and engines
+  (`src/core/AiCatalog.cpp`: `APP_HOMEPAGE` + `/releases/download/`). Installed programs keep reading these addresses, so
+  `APP_HOMEPAGE` must not simply be changed to this repository: the models would no longer be found.
+- Problem reports and ideas stay on the Collection (the program's Help menu, `CONTRIBUTING.md`, the issue forms).
+- A session cannot read GitHub's Actions pages through its proxy: results come from the commit status `linux/full` and
+  from the pre-releases, as before.
+
 ## RELEASE_HANDOVER.md and handover/ (0.108.0, item 367)
 
 - Every release, untested ones too, carries RELEASE_HANDOVER.md beside its files (not in the signed checksum list):

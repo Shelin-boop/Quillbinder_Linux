@@ -10,6 +10,8 @@
 # <run id>-st-summary.txt. A Claude Code session cannot read the Actions API, but it can read releases.
 # The notes of the pre-release say "status=running" and, at the end, "status=done".
 # Only when the writer asks for a system test.
+# 2026-12-18: runs in the Linux line's own repository, Shelin-boop/Quillbinder_Linux (the guard of the job "build"), and its
+# pre-release "linux-st" is that repository's.
 name: Linux system test
 
 on:
@@ -39,7 +41,7 @@ concurrency:
 
 jobs:
   plan:
-    if: github.repository == 'Shelin-boop/Quillbinder_Collection' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    if: github.repository == 'Shelin-boop/Quillbinder_Linux' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     outputs:
