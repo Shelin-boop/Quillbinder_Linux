@@ -4,12 +4,21 @@ Quillbinder is a writing program (binder, editor, corkboard, outliner, inspector
 Scrivener; it reads and writes Scrivener's file formats but is an independent program (GPL-3.0-or-later since 0.100.0).
 C++17, Qt 6.12.1 (The Qt Company's build); Linux builds on Ubuntu 24.04.
 
-**Three code bases (2026-12-17, the writer's decision).** This branch line (`main`, work branches `linux/...`) is the
-**Linux** program only. Windows (`windows/main`) and Android (`android/main`) are code bases of their own, developed and
+**Three code bases (2026-12-17, the writer's decision).** This repository (`main`, work branches `linux/...`; the cloud
+sessions' `claude/...`) is the **Linux** program only. Windows and Android are code bases of their own, developed and
 released apart; the three stay functionally the same and compatible by their first two version numbers. Nothing of
 Windows or Android belongs in this line (no code paths, scripts, workflows or checks of theirs); English and German are
 the program's only languages. Never copy text, pictures or code of Scrivener, Scapple or their manuals and tutorials into the source;
 describe functions in words of your own.
+
+**This repository (2026-12-18).** `Shelin-boop/Quillbinder_Linux` is where the Linux line is developed, built and
+tested; its `main` began as one commit with the files of `Shelin-boop/Quillbinder_Collection`'s `main` at 0.108.0 rc9
+(the history before it is in the Collection). Still on the Collection, and read from there: the update file and the
+download page (installed programs look there), the AI models and engines that the program downloads (`APP_HOMEPAGE`),
+the ready-made build packs (`QB_DEPS_REPO`, `QB_QT_REPO`), the issues and discussions, and the releases. Only
+`linux.yml` and `system-test.yml` run here; the other workflows (releases, packs, Qt, models, compiler cache, security
+watch, the test over the internet) are still guarded to the Collection and do nothing here until the writer decides how
+the releases move. Details: `docs/dev-notes/repository.md`, first section.
 
 **Before a job** follow the project's instructions and its to-do list (`claude/quillbinder-version-todo.md`, kept outside
 this repository; they win over this file; the rules card and board of before 2026-12-17 are gone). What this file held

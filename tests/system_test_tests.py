@@ -159,7 +159,7 @@ check("it starts by hand or on a push to linux-st/** only", "workflow_dispatch:"
 check("it names no secret and no pull request event anywhere", "secrets." not in wf and "pull_request" not in re.sub(r"#[^\n]*", "", wf))
 uses = re.findall(r"uses:\s*(\S+)", wf)
 check("every action is pinned to a commit", uses and all(re.match(r"[\w./-]+@[0-9a-f]{40}$", u) for u in uses), uses)
-check("it guards the repository and reads the run file", "github.repository == 'Shelin-boop/Quillbinder_Collection'" in wf
+check("it guards the repository (the Linux line's own, since 2026-12-18) and reads the run file", "github.repository == 'Shelin-boop/Quillbinder_Linux'" in wf
       and "tests/crashsafe/system-test-run.txt" in wf)
 check("it publishes to the pre-release linux-st and joins the summaries", "linux-st" in wf and "system-test-join.sh" in wf
       and "system-test-collect.sh" in wf and "system-test-shard.py" in wf)

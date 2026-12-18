@@ -2,6 +2,8 @@
 
 **A writing studio for novels and other long texts.** Plan, write, revise, and make a book of it, all in one program. Free and open source.
 
+**This repository** is where the Linux version is developed and tested. Downloads for every system, problem reports, and ideas are at [Quillbinder_Collection](https://github.com/Shelin-boop/Quillbinder_Collection).
+
 <!-- TRAILER: the address GitHub gives the uploaded video, on a line of its own; until then the picture: -->
 ![The main window of Quillbinder with its Welcome project](docs/images/main-window.png)
 

@@ -1,8 +1,10 @@
 # The Linux build and full test of the work branches (S0 of the 1.0 process, 2026-12-05).
 #
-# Runs on a push to a Linux work branch (linux/...) and to main, or by hand (since 0.108.0 Windows and Android are code bases of
-# their own, windows/main and android/main, with their own workflows). Every such push builds Linux on GitHub's machines (free for the
-# public repository) and runs its suites; the commit status "linux/full" says how they ended.
+# Runs on a push to a Linux work branch (linux/..., and claude/... of the cloud sessions) and to main, or by hand (since 0.108.0
+# Windows and Android are code bases of their own, with their own workflows). Every such push builds Linux on GitHub's machines (free
+# for the public repository) and runs its suites; the commit status "linux/full" says how they ended.
+# 2026-12-18: the Linux line moved to its own repository, Shelin-boop/Quillbinder_Linux; this workflow runs there only (the guard
+# of each job). The ready-made packs (Qt, FFmpeg, encryption, AI engine, ...) still come from Quillbinder_Collection's releases.
 #  - A work branch: the build with the test switches, then the full suite (tools/run-all-tests.sh, X11); a suite that
 #    fails runs once more, as in release.yml (the rare timing failures of a small machine); the status "linux/full"
 #    names the suites that still fail, and those that passed only when run again.
@@ -16,7 +18,7 @@ name: Linux build
 
 on:
   push:
-    branches: ['linux/**', 'main']
+    branches: ['linux/**', 'claude/**', 'main']
   workflow_dispatch:
 
 permissions:
@@ -29,7 +31,7 @@ concurrency:
 
 jobs:
   tests:
-    if: github.repository == 'Shelin-boop/Quillbinder_Collection'
+    if: github.repository == 'Shelin-boop/Quillbinder_Linux'
     runs-on: ubuntu-24.04
     container: ubuntu:24.04
     timeout-minutes: 330
@@ -204,7 +206,7 @@ jobs:
   # itself (Ubuntu 24.04, the address found by the script) and in a Debian 13 container with systemd as its first
   # process (tests/server/relay-run.sh). Its result is part of the status "linux/full".
   server:
-    if: github.repository == 'Shelin-boop/Quillbinder_Collection' && github.ref != 'refs/heads/main'
+    if: github.repository == 'Shelin-boop/Quillbinder_Linux' && github.ref != 'refs/heads/main'
     strategy:
       fail-fast: false
       matrix:
@@ -232,7 +234,7 @@ jobs:
 
   status:
     needs: [tests, server]
-    if: always() && github.ref != 'refs/heads/main' && github.repository == 'Shelin-boop/Quillbinder_Collection'
+    if: always() && github.ref != 'refs/heads/main' && github.repository == 'Shelin-boop/Quillbinder_Linux'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:

@@ -39,9 +39,9 @@ Questions, remarks, and ideas you would like to talk over before proposing them:
 
 ## Changes to the source
 
-Quillbinder is developed in this repository, on branches and pull requests of the project itself. For
-now **it takes pull requests from the project's collaborators only**, so a change from outside comes as
-an issue:
+The Linux version of Quillbinder is developed in this repository (since 2026-12-18; before, in
+Quillbinder_Collection), on branches and pull requests of the project itself. For now **it takes pull
+requests from the project's collaborators only**, so a change from outside comes as an issue:
 
 1. Describe the change in an issue first (the form "Propose a function", or "Report a problem" for a
    fix). For anything larger, wait for an answer before you write code.
