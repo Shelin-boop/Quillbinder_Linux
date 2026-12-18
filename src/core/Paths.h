@@ -1,0 +1,21 @@
+#pragma once
+#include "AppInfo.h"
+
+#include <QDir>
+#include <QStandardPaths>
+#include <QString>
+
+namespace qb {
+
+// Per-user data folder: ~/.local/share/<AppName> (plugins, backups,
+// templates, compile formats, dictionaries).
+// Windows (port, W4b, 2026-11-12): portable, the folder "data" inside the program folder (the folder the writer unpacked
+// the program into; an installed update runs from data\core\<version> and still names the built-in program's folder),
+// so nothing lasting is written outside it. Test builds: QB_DATA_DIR points elsewhere, and Qt's test mode keeps the
+// folder of the tests written before W4b (w3).
+inline QString dataDir()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QLatin1String("/" QB_APP_NAME);
+}
+
+} // namespace qb

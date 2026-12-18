@@ -1,0 +1,190 @@
+{
+  "format": 2,
+  "release": "models-4",
+  "engine": "CTranslate2 4.9.0",
+  "models": [
+    {
+      "id": "qwen3-1.7b",
+      "kinds": [
+        "corrector",
+        "translator"
+      ],
+      "type": "chat",
+      "title": "Qwen3 1.7B (Qwen team, Alibaba Cloud)",
+      "summary": "The default: a small general model that translates between English and German and proofreads in both. Fast, needs about 3 GB of memory. Free for any use.",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "nonCommercial": false,
+      "credit": "Qwen3-1.7B by the Qwen team (Alibaba Cloud), https://huggingface.co/Qwen/Qwen3-1.7B, licensed under Apache-2.0. Changed: converted to CTranslate2 with 8-bit weights.",
+      "release": "models-2",
+      "memoryMB": 2768,
+      "source": "https://huggingface.co/Qwen/Qwen3-1.7B/tree/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "tokenizer": {
+        "type": "bpe",
+        "file": "tokenizer.json"
+      },
+      "chat": {
+        "template": "chatml",
+        "thinkTags": true
+      },
+      "files": [
+        {
+          "name": "MODEL-LICENSE.txt",
+          "asset": "qwen3-1.7b--MODEL-LICENSE.txt",
+          "size": 374,
+          "sha256": "d41abb3c00d399cd1329a07947487efdd7ae0a390f0cd8aed2a30773bf50f175"
+        },
+        {
+          "name": "config.json",
+          "asset": "qwen3-1.7b--config.json",
+          "size": 147,
+          "sha256": "3361b85af004d8990d67a351aded9c60c3ef30bcd386a809b0c1dd80f93198ef"
+        },
+        {
+          "name": "model.bin",
+          "asset": "qwen3-1.7b--model.bin",
+          "size": 1723631567,
+          "sha256": "d29d3e99d421082bd6b699394b39b654918000b69f499fdcb1c1492255e38bbd"
+        },
+        {
+          "name": "tokenizer-check.json",
+          "asset": "qwen3-1.7b--tokenizer-check.json",
+          "size": 4505,
+          "sha256": "71b886fb8a50f283938cbc4ecca91f447dba51b8ef347f25fb7e11601d3662e4"
+        },
+        {
+          "name": "tokenizer.json",
+          "asset": "qwen3-1.7b--tokenizer.json",
+          "size": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "name": "vocabulary.json",
+          "asset": "qwen3-1.7b--vocabulary.json",
+          "size": 3861154,
+          "sha256": "bc2e9b64c2cacad6982f9fe1a13f947e145889d19119ad0ccd3f72e809cedd10"
+        }
+      ],
+      "sizeMB": 1739
+    },
+    {
+      "id": "qwen3-4b",
+      "kinds": [
+        "corrector",
+        "translator"
+      ],
+      "type": "chat",
+      "title": "Qwen3 4B (Qwen team, Alibaba Cloud)",
+      "summary": "The same, better and slower: about 6 GB of memory. Free for any use.",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "nonCommercial": false,
+      "credit": "Qwen3-4B-Instruct-2507 by the Qwen team (Alibaba Cloud), https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507, licensed under Apache-2.0. Changed: converted to CTranslate2 with 8-bit weights.",
+      "release": "models-2",
+      "memoryMB": 5533,
+      "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "tokenizer": {
+        "type": "bpe",
+        "file": "tokenizer.json"
+      },
+      "chat": {
+        "template": "chatml",
+        "thinkTags": false
+      },
+      "files": [
+        {
+          "name": "MODEL-LICENSE.txt",
+          "asset": "qwen3-4b--MODEL-LICENSE.txt",
+          "size": 408,
+          "sha256": "1c491c9ca7f8e4230a017f9835a609e87a2e74d46bd23f5f15d0342f55c31c95"
+        },
+        {
+          "name": "config.json",
+          "asset": "qwen3-4b--config.json",
+          "size": 147,
+          "sha256": "3361b85af004d8990d67a351aded9c60c3ef30bcd386a809b0c1dd80f93198ef"
+        },
+        {
+          "name": "model.bin",
+          "asset": "",
+          "size": 4027735607,
+          "sha256": "4307805dc2a0f2b7a10e2d514e4627db153924ad2d4a808dc9a3ea593c1d2083",
+          "parts": [
+            {
+              "asset": "qwen3-4b--model.bin.part1",
+              "size": 1900000000,
+              "sha256": "4ca00947912aa7f341eecbf3e2544395b41ffba7f989e9278edb1fe4656bae47"
+            },
+            {
+              "asset": "qwen3-4b--model.bin.part2",
+              "size": 1900000000,
+              "sha256": "b3f4f6978fe35c9434c168f98d900b9d2318690826eccd97a8ddfa5f88fc8a16"
+            },
+            {
+              "asset": "qwen3-4b--model.bin.part3",
+              "size": 227735607,
+              "sha256": "d701c01ae6900781e620ded6b30f9eb3fc4c53ad6a6c94b30b93516d32beb4a7"
+            }
+          ]
+        },
+        {
+          "name": "tokenizer-check.json",
+          "asset": "qwen3-4b--tokenizer-check.json",
+          "size": 4425,
+          "sha256": "e14668cb9979e0740212d43b89400d28c88639215d00a9e747df03732b82e5dc"
+        },
+        {
+          "name": "tokenizer.json",
+          "asset": "qwen3-4b--tokenizer.json",
+          "size": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "name": "vocabulary.json",
+          "asset": "qwen3-4b--vocabulary.json",
+          "size": 3861154,
+          "sha256": "bc2e9b64c2cacad6982f9fe1a13f947e145889d19119ad0ccd3f72e809cedd10"
+        }
+      ],
+      "sizeMB": 4043
+    },
+    {
+      "id": "wiktionary-de",
+      "kinds": [
+        "dictionary"
+      ],
+      "type": "data",
+      "title": "German dictionary (extract of the Wiktionary)",
+      "summary": "Word classes, meanings and English words for German words; used first when you translate a single German word. Licensed under CC BY-SA 4.0: the license is shown before the download.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "nonCommercial": false,
+      "askLicense": true,
+      "credit": "Dictionary data from the English Wiktionary (en.wiktionary.org) by its contributors, taken from the extract of kaikki.org (made with wiktextract), licensed under CC BY-SA 4.0. Changed: reduced to word classes, English words and definitions, and inflected forms.",
+      "release": "models-3",
+      "memoryMB": 0,
+      "source": "https://kaikki.org/dictionary/German/",
+      "files": [
+        {
+          "name": "DICTIONARY-LICENSE.txt",
+          "asset": "wiktionary-de--DICTIONARY-LICENSE.txt",
+          "size": 1104,
+          "sha256": "2fe6c45e77b3cd504022fae3d0e0bb86335284ca467f836d26077ac46f7f587a"
+        },
+        {
+          "name": "LICENSE-CC-BY-SA-4.0.txt",
+          "asset": "wiktionary-de--LICENSE-CC-BY-SA-4.0.txt",
+          "size": 20138,
+          "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+        },
+        {
+          "name": "de-dictionary.qz",
+          "asset": "wiktionary-de--de-dictionary.qz",
+          "size": 3905809,
+          "sha256": "2b990c5350b4b2325850616bf92dace939fe58ce0c2f1d82eafdf87b9e82062f"
+        }
+      ],
+      "sizeMB": 4
+    }
+  ]
+}
